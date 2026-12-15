@@ -12,13 +12,17 @@
 <meta property="og:title" content="GORILLA | More Business. Less Searching.">
 <meta property="og:description" content="شركتك تستحق أن تنمو. موقع وتسجيل وتكويد واكتشاف عملاء وتواصل يومي — 1,000 ريال تأسيس + 500 ريال شهرياً.">
 <meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://korea198660-netizen.github.io/gorilla-sa/">
+<meta property="og:url" content="https://korea198660-netizen.github.io/gorilla-sa/">
+<meta property="og:site_name" content="GORILLA">
+<meta name="twitter:title" content="GORILLA | More Business. Less Searching.">
 <link rel="alternate" hreflang="ar" href="index.html">
 <link rel="alternate" hreflang="en" href="en.html">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23050505'/><path d='M72 30A28 28 0 1 0 76 56H54' fill='none' stroke='%23D4AF37' stroke-width='11'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add('js');</script>
+<script>document.documentElement.classList.add('js');window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -439,6 +443,22 @@
     *,*::before,*::after{animation:none!important;transition:none!important}
     .js .reveal{opacity:1;transform:none}
   }
+
+  /* SaaS conversion additions */
+  .trust-strip{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;margin-top:26px;color:var(--muted);font-size:15px}
+  .trust-strip span::before{content:"✓ ";color:var(--gold);font-weight:700}
+  .compare{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:980px;margin:0 auto}
+  .compare .col{border:1px solid var(--line-soft);border-radius:var(--r);padding:30px;background:var(--panel)}
+  .compare .col.win{border-color:rgba(212,175,55,.45)}
+  .compare h3{margin:0 0 16px;font-size:20px}
+  .compare ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;color:var(--muted)}
+  .compare li::before{content:"✕ ";color:#B0563F;font-weight:700}
+  .compare .win li::before{content:"✓ ";color:var(--gold)}
+  .fit{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:980px;margin:34px auto 0}
+  .fit .col{border:1px solid var(--line-soft);border-radius:var(--r);padding:28px;background:var(--panel)}
+  .fit h3{margin:0 0 14px}
+  .fit ul{margin:0;padding-inline-start:20px;color:var(--muted);display:grid;gap:10px}
+  @media(max-width:760px){.compare,.fit{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -470,15 +490,16 @@
     <span class="eyebrow reveal" lang="en"><span class="dot" aria-hidden="true"></span>BUILD&nbsp;&nbsp;·&nbsp;&nbsp;REGISTER&nbsp;&nbsp;·&nbsp;&nbsp;GROW</span>
     <h1 class="reveal" lang="en">More Business.<br><em>Less Searching.</em></h1>
     <h2 class="reveal">شركتك تستحق أن تنمو.</h2>
-    <p class="lead reveal">نساعد شركات المقاولات ومواد البناء وتنفيذ المعارض في السعودية على بناء حضورها الرقمي، والتسجيل والتكويد لدى الجهات، والوصول إلى فرص أعمال جديدة — كل ذلك في اشتراك واحد.</p>
+    <p class="lead reveal">موظف تطوير أعمال رقمي لشركتك: موقع احترافي، تسجيل وتكويد لدى الجهات، وقوائم عملاء مستهدفين مع تواصل يومي ومتابعة للردود — لتصلك إحالات المشتريات والفرص بدلاً من البحث عنها بنفسك.</p>
     <div class="reveal"><span class="price-badge">رسوم تأسيس <b>1,000</b> ريال مرة واحدة + <b>500</b> ريال شهرياً — بدون التزام طويل</span></div>
     <div class="cta reveal">
-      <a class="btn btn-gold" href="#subscribe">ابدأ الاشتراك</a>
+      <a class="btn btn-gold" href="#subscribe" data-cta="hero">سجّل وابدأ الآن</a>
       <a class="btn btn-ghost" href="https://wa.me/966510747670?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF%20%D8%B9%D9%86%20GORILLA">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.82 9.82 0 1 1 8.38 4.63zm0-21.62C5.5.17.16 5.5.16 12.05c0 2.1.55 4.15 1.6 5.96L.06 24l6.15-1.61a11.85 11.85 0 0 0 5.83 1.49h.01c6.55 0 11.88-5.33 11.88-11.88C23.93 5.5 18.6.17 12.05.17z"/></svg>
         واتساب
       </a>
     </div>
+    <div class="trust-strip reveal"><span>بدون التزام طويل</span><span>إلغاء في أي وقت</span><span>تقرير أسبوعي بالأرقام</span><span>190 رسالة مستهدفة في يوم واحد في تشغيل فعلي</span></div>
     <div class="scroll-hint reveal" aria-hidden="true"><span>SCROLL</span><span class="rail"></span></div>
   </div>
 </div>
@@ -550,6 +571,18 @@
   </div>
 </div></section>
 
+<section><div class="wrap">
+  <div class="sec-head reveal"><span class="sec-eyebrow">الفرق</span><h2 class="title">بدون GORILLA <em>أو معها؟</em></h2></div>
+  <div class="compare">
+    <div class="col reveal"><h3>بدون GORILLA</h3><ul><li>تبحث عن العملاء بنفسك بين المشاريع والمناقصات</li><li>موقع ضعيف أو غير موجود عند بحث الجهات عنك</li><li>تسجيل وتكويد متأخر عند كل جهة جديدة</li><li>متابعة يدوية متقطعة وردود تضيع</li></ul></div>
+    <div class="col win reveal"><h3>مع GORILLA</h3><ul><li>قوائم عملاء مستهدفين ببيانات موثقة في قطاعك ومدينتك</li><li>موقع شركة احترافي يعكس هويتك ومشاريعك</li><li>ملف تأهيل جاهز للتسجيل والتكويد لدى الجهات</li><li>تواصل يومي ومتابعة منظمة وتقرير أسبوعي بالأرقام</li></ul></div>
+  </div>
+  <div class="fit">
+    <div class="col reveal"><h3>GORILLA مناسبة لك إذا…</h3><ul><li>شركة مقاولات أو مواد بناء أو تنفيذ معارض في السعودية</li><li>عندك قدرة تنفيذ وتبحث عن فرص ومشاريع جديدة</li><li>لا يوجد عندك فريق تطوير أعمال متفرغ</li></ul></div>
+    <div class="col reveal"><h3>وليست مناسبة إذا…</h3><ul><li>تبحث عن ضمان صفقات أو مشاريع بعينها</li><li>لا تستطيع الرد على الفرص والردود الواردة</li><li>نشاطك خارج قطاعات المقاولات والبناء والمعارض</li></ul></div>
+  </div>
+</div></section>
+
 <section id="pricing" class="alt"><div class="wrap">
   <div class="sec-head reveal">
     <span class="sec-eyebrow">الأسعار</span>
@@ -583,6 +616,7 @@
   </div>
   <p class="together reveal">يُدفعان معاً لبدء الاشتراك — ثم 500 ريال فقط كل شهر.</p>
   <p class="scope reveal">ضمن نطاق قطاع ومدينة يُتفق عليهما عند الاشتراك.</p>
+  <div class="cta reveal" style="justify-content:center;margin-top:28px"><a class="btn btn-gold" href="#subscribe" data-cta="pricing">سجّل وابدأ الآن</a></div>
 </div></section>
 
 <section class="faq"><div class="wrap">
@@ -597,6 +631,9 @@
     <details class="reveal"><summary>هل قبول التسجيل لدى الجهات مضمون؟<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="a"><p>نجهز ملف تأهيلك ونقدمه ونتابع، وقرار القبول يعود للجهة نفسها.</p></div></details>
     <details class="reveal"><summary>كم تستغرق البداية وماذا تحتاجون مني؟<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="a"><p>بعد الاشتراك نحتاج بيانات شركتك الأساسية ومستندات التأهيل المتوفرة، ثم نبدأ التأسيس: الموقع والقوائم وملف التسجيل، وبعدها ينطلق التواصل اليومي.</p></div></details>
     <details class="reveal"><summary>هل يوجد التزام طويل؟<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="a"><p>لا؛ الاشتراك شهري والإلغاء في أي وقت.</p></div></details>
+      <details class="reveal"><summary>متى أرى النتائج؟<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="a"><p>التأسيس يبدأ فور التسجيل، وأول حملة تواصل تنطلق بعد تجهيز الموقع والقوائم وملف التسجيل. الردود قد تبدأ من أول حملة — كما حدث في تشغيلنا الفعلي — لكن حجمها وتوقيتها يختلفان حسب القطاع والمدينة، لذلك يصلك تقرير أسبوعي بالأرقام لتحكم بنفسك.</p></div></details>
+    <details class="reveal"><summary>من يملك الموقع والدومين وبيانات العملاء؟<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="a"><p>موقع شركتك وبياناتك وردود عملائك ملكك. عند الإلغاء نسلّمك ملفات الموقع وقوائمك وردودك، ويبقى دومينك باسمك إذا سجلته باسم شركتك.</p></div></details>
+    <details class="reveal"><summary>كيف ألغي الاشتراك؟<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="a"><p>برسالة واتساب أو بريد واحدة، دون غرامات أو التزام طويل. يتوقف التشغيل بنهاية الشهر المدفوع، وتحتفظ بموقعك وبياناتك.</p></div></details>
   </div>
 </div></section>
 
@@ -803,6 +840,10 @@
     });
   });
 })();
+  /* conversion events (dataLayer; connect GA4/GTM ID later) */
+  document.querySelectorAll('[data-cta]').forEach(function(a){a.addEventListener('click',function(){window.dataLayer.push({event:'cta_click',cta:a.getAttribute('data-cta')});});});
+  var sf=document.getElementById('subForm');
+  if(sf){sf.addEventListener('submit',function(){window.dataLayer.push({event:'registration_submit'});});}
 </script>
 <script type="text/javascript">
 var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
